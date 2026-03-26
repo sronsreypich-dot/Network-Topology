@@ -1,0 +1,5 @@
+{
+  "name": "BESS IP Network Topology Architect",
+  "description": "A utility-grade IP network topology designer for Battery Energy Storage Systems (BESS), featuring hierarchical architecture, redundancy planning, and cybersecurity integration.",
+  "requestFramePermissions": []
+}
